@@ -1,0 +1,1 @@
+facture_id,type,date_facture,numero_fournisseur,tiers_nom,tiers_ice,tiers_if,tiers_ville,ligne,designation,categorie,quantite,prix_unitaire_ht,taux_tva,mode_paiement,date_echeance,total_ttc_facture
