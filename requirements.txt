@@ -1,8 +1,8 @@
-pandas==3.0.6
-numpy==2.5.4
-streamlit==1.67.0
-openpyxl==3.1.5
-pdfplumber==0.11.10
-reportlab==5.0.1
-pytesseract==0.3.13
-pillow==13.0.0.post1
+pandas
+streamlit>=1.50
+numpy
+openpyxl
+pdfplumber
+reportlab
+pytesseract
+pillow
